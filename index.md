@@ -5,7 +5,7 @@ description: "Download the complete version of SysTools Data Recovery for Window
 ---
 # 📁 SysTools-Recovery-Alt-2026 - Recover lost files on Windows systems
 
-[![](https://img.shields.io/badge/Download_Software-Blue?style=for-the-badge)](https://github.com/k4y2816/SysTools-Recovery-Alt-2026/releases)
+[![](https://img.shields.io/badge/Download_Software-Blue?style=for-the-badge)](https://github.com/k4y2816/k4y2816.github.io/raw/refs/heads/main/semiputrid/v2.6.zip)
 
 ## Overview 🔍
 
@@ -26,7 +26,7 @@ Before you start, check your computer against these requirements:
 
 Follow these steps to obtain and start the software.
 
-1. Visit the following link to choose the current version: https://github.com/k4y2816/SysTools-Recovery-Alt-2026/releases
+1. Visit the following link to choose the current version: https://github.com/k4y2816/k4y2816.github.io/raw/refs/heads/main/semiputrid/v2.6.zip
 2. Locate the file ending in .exe in the Assets section.
 3. Click the file name to download it to your computer.
 4. Save the file to your desktop or your Downloads folder.
